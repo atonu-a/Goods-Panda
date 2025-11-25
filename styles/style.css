@@ -1,0 +1,232 @@
+*{
+    font-family: "Plus Jakarta Sans", sans-serif; 
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #E5E5E5;
+}
+/* Button */
+button{
+    cursor: pointer;
+}
+button:hover{
+        transform: translateY(-2px) scale(1.03);
+        
+}
+/* Titles */
+.title{
+    font-size: 36px;
+    font-weight:500;
+    margin-bottom:24px ;
+    color: #1F1F1F;
+}
+/* navbar */
+header{
+    display: flex;
+    justify-content: space-between;
+    
+    margin:20px 156px 0px 156px;
+}
+/* Header ends */
+
+/* Hero starts */
+#hero-container{
+    background-color: #FEEAE9;
+    border-radius:16px ;
+    display: flex;
+    justify-content: space-between;
+    margin:50px 156px;
+    padding:100px 75px;
+    
+}
+#hero-texts{
+    width: 60%;
+    
+}
+#hero-texts h1{
+    color: #1F1F1F;
+    font-weight: bold;
+    font-size: 56px;
+    margin: 8px 0;
+}
+#hero-texts p{
+    color:#4E4E4E;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    margin: 8px 0;
+}
+#hero-texts h4{
+    color: #FF136F;
+    font-size: 41px;
+    margin: 8px 0;
+    font-weight: 600;
+}
+#hero-texts #hero-button{
+    background-image: linear-gradient(#FF589B,#FF136F);
+    border: 0px;
+    color: white;
+    font-size: 16px;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-weight: 500;
+    text-align: center;
+    justify-content: center;
+    
+}
+/* Hero ends */
+
+
+/* Category starts */
+#category{
+    margin: 0 156px 98px 156px;
+    
+}
+#category #ctg-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+
+}
+#ctg-container .ctg{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 359px;
+    min-width: 278px;
+    color: white;
+    font-size: 36px;
+    font-weight: 600;
+    padding: 10px 0px;
+    border-radius: 10px;
+    
+    
+
+}
+#ctg1{
+    background-color: #FF9C35;
+}
+#ctg2{
+    background-color: #FF136F;
+}
+#ctg3{
+    background-color: #3F07F8;
+}
+/* Category ends */
+
+/* shoes starts */
+#shoes-container{
+    margin: 0 156px 98px 156px;
+
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.products .product{
+    border:2px solid #929292;
+    width: 360px;
+    min-width: 278px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0px 6px 20px 1px rgba(146, 146, 146, .2);
+}
+.products .product .desc{
+    text-align: center;
+    padding: 24px;
+}
+.products .product .desc h5{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #1F1F1F;
+}
+.products .product .desc p{
+    color: #4E4E4E;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+.products .product .desc button{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    border-radius:6px ;
+    padding: 14px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: none;   
+}
+
+/* shoes ends */
+
+/* Bag starts */
+#bags-container{
+    margin: 0 156px 98px 156px;
+}
+/* Bag ends */
+
+/* Newsletter starts */
+#newsletter-container{
+    margin: 0 156px 98px 156px;
+    padding: 146px 246px;
+    background-color:#FEEAE9;
+}
+#newsletter{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#newsletter h3{
+    font-size: 30px;
+    font-weight: 600;
+    color: #1F1F1F;
+    margin-bottom: 4px;
+}
+#newsletter p{
+    font-size: 16px;
+    font-weight: 500;
+    color: #707070;
+    margin-bottom: 16px;
+}
+#in{
+    position: relative;
+    width: 663px;
+}
+#in #input{
+    width: 100%;
+    padding:10px ;
+    font-size: 24px;
+    color: #cccccc;
+    padding-left: 20px;
+    border: 2px solid #FF136F;
+    border-radius: 6px;
+}
+#input:focus{
+    border: 2px solid #FF136F;
+    color: #FF136F!important;
+    outline: none;
+}
+
+#send{
+    position: absolute;
+    font-size: 24px;
+    right: -35px;
+    top: 50%;      
+    transform: translateY(-50%);
+    background-image: linear-gradient(#FF589B, #FF136F);
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: 2px solid #FF136F;
+    color: white;
+
+}
+#send:focus {
+    outline: none;
+}
+/* Newsletter ends */

@@ -1,0 +1,224 @@
+/* For laptops */
+/*  */
+@media screen and (max-width:1200px) {
+    /* Header */
+    header {
+        margin: 10px 75px 0px 75px;
+    }
+    /* hero */
+    #hero-container{
+        margin: 50px 75px;
+        padding: 60px 50px;
+        
+    }
+    #hero-texts{
+        transform: scale(0.9);
+    }
+    .product-image{
+        transform: scale(0.9);
+    }
+    /* category */
+    #category {
+        margin: 0 75px 98px 75px;
+    
+    }
+    #ctg-container .ctg{
+        min-width: 265px;
+    }
+    /* shoes */
+    #shoes-container{
+        margin: 0 75px 98px 75px;
+    }
+    .products .product{
+        min-width: 265px;
+    }
+    /* bags */
+    #bags-container{
+        margin: 0 75px 98px 75px;
+    }
+    /* newsletter */
+    #newsletter-container{
+        margin: 0px 75px 98px 75px;
+        padding: 146px 52px;
+    }
+
+}
+/*  */
+
+/* For tablets */
+/*  */
+@media screen and (max-width:992px) {
+    /* header */
+    header{
+        margin: 10px 50px 0px 50px;
+    }
+    /* Titles */
+    .title {
+        font-size: 30px;
+        font-weight: 600;
+        margin-bottom: 24px;
+        color: #1F1F1F;
+    }
+    /* hero */
+        #hero-container {
+            margin: 75px 50px;
+            padding: 50px 40px;
+            flex-direction: column-reverse;
+            justify-content: center;
+            text-align: center;
+    
+        }
+        #hero-texts {
+            width: 100%;
+            text-align: left;
+        }
+        #hero-texts h1{
+            font-size: 45px;
+        }
+        #hero-texts p{
+            font-size:16px ;
+        }
+    /* category */
+        #category {
+            margin: 75px 50px;
+            text-align: center;
+        }
+        #ctg-container{
+            flex-direction: column;
+            align-items: center;
+        }
+        #ctg-container .ctg {
+            min-width: unset;
+            font-size: 30px;
+
+        }
+    /* shoes */
+    #shoes-container{
+        margin:75px 50px;
+        text-align: center;
+    }
+    .products{
+        flex-direction: column;
+        align-items: center;
+    }
+    .product img{
+        transform: scale(0.8);
+    }
+    /* bags */
+    #bags-container{
+        margin: 50px 50px;
+        text-align: center;
+    }
+    /* newsletter */
+    #newsletter-container{
+        margin: 75px 50px;
+    }
+        #newsletter h3{
+            font-size: 28px;
+        }
+    #in{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        width: 300px;
+        text-align: center;
+        
+    }
+    #in #input{
+        width: 100%;
+    }
+    #send {
+        position: static;
+        width: 100px;
+        padding: 10px;
+        font-size: 24px;
+        right: 0;
+        top: 0;
+        transform: unset;
+        background-image: linear-gradient(#FF589B, #FF136F);
+        padding: 10px 10px;
+        border-radius: 6px;
+        border: 2px solid #FF136F;
+        color: white;
+
+    }
+
+}
+/*  */
+
+
+/* For phones */
+/*  */
+@media screen and (max-width:640px) {
+    /* header */
+    header{
+        margin: 5px 20px 0px 20px;
+        
+    }
+    header a img{
+        width: 100px;
+    }
+        /* Titles */
+        .title {
+            font-size: 28px;
+        }
+    /* hero */
+        #hero-container {
+            margin: 50px 20px;
+            padding: 20px 20px;
+            flex-direction: column-reverse;
+            justify-content: center;
+            text-align: center;
+    
+        }
+        #hero-container img{
+            width: 80%;
+        }
+    
+        #hero-texts {
+            width: 100%;
+            text-align: left;
+        }
+    
+        #hero-texts h1 {
+            font-size: 35px;
+        }
+    
+        #hero-texts p {
+            font-size: 16px;
+        }
+        #hero-texts h4{
+            font-size: 30px;
+        }
+        #hero-button {
+            font-size: 14px;
+            padding: 10px;
+            border-radius: 6px;
+            font-weight: 500;
+            text-align: center;
+            justify-content: center;
+        
+        }
+    /* Category */
+    #category{
+        margin: 50px auto;
+    }
+    #ctg-container .ctg{
+        width:280px ;
+    }
+    .products .product{
+        width: 280px;
+    }
+    /* newsletter */
+    #newsletter-container{
+        margin: 50px 20px;
+    }
+        #newsletter h3{
+            font-size: 24px;
+        }
+    #in{
+        transform: scale(0.7);
+    }
+}
+/*  */
